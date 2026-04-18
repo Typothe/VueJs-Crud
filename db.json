@@ -1,0 +1,35 @@
+{
+  "contacts": [
+    {
+      "id": "2",
+      "name": "Bob Martin",
+      "email": "bob@example.net",
+      "phone": "9876543210"
+    },
+    {
+      "id": "GY8o6Tz67UU",
+      "name": "mohamed",
+      "email": "mohamed@gmail.com",
+      "phone": "0544444433"
+    },
+    {
+      "id": "1CoFpvsVnjo",
+      "name": "mohammad",
+      "email": "mohamed@gmail.com",
+      "phone": "0544444433"
+    },
+    {
+      "id": "4XUqlizoV30",
+      "name": "Mahmoud",
+      "email": "mohamed@gmail.com",
+      "phone": "0544444433"
+    },
+    {
+      "id": "rhfT5ChLUlE",
+      "name": "Test",
+      "email": "test@gmail.com",
+      "phone": "0650835769"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
